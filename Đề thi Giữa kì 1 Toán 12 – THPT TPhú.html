@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đề thi Giữa kì 1 Toán 12 – THPT TPhú</title>
+  <style>
+    img { width: 80%; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+  <h1>Đề thi Giữa kì 1 Toán 12 – THPT TPhú</h1>
+
+  <div id="de-thi-container"></div>
+
+  <script>
+    const pages = [
+      "21.jpg",
+      "22.jpg",
+      "23.jpg",
+      "24.jpg",
+      "25.jpg"
+    ];
+
+    const container = document.getElementById("de-thi-container");
+
+    pages.forEach(src => {
+      const img = document.createElement("img");
+      img.src = src;
+      container.appendChild(img);
+    });
+  </script>
+</body>
+</html>

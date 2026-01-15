@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đề thi minh họa 1 Giữa kì 1 Toán 12 – THPT Việt Đức</title>
+  <style>
+    img { width: 80%; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+  <h1>Đề thi minh họa số 1 Giữa kì 1 Toán 12 – THPT Việt Đức</h1>
+
+  <div id="de-thi-container"></div>
+
+  <script>
+    const pages = [
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg"
+    ];
+
+    const container = document.getElementById("de-thi-container");
+
+    pages.forEach(src => {
+      const img = document.createElement("img");
+      img.src = src;
+      container.appendChild(img);
+    });
+  </script>
+</body>
+</html>
