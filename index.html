@@ -1,24 +1,189 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head><link rel="stylesheet" href="style.css">
-  <meta charset="UTF-8">
-  <title>Kho Đề Ôn Thi</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kho Đề Ôn Thi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg: #f8fafc;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: var(--bg);
+            background-image: radial-gradient(#cbd5e1 0.5px, transparent 0.5px);
+            background-size: 20px 20px; /* Tạo chấm bi nhẹ cho nền */
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .grid-exams {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+        }
+
+        .exam-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-decoration: none;
+            color: #334155;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+
+        .exam-card:hover {
+            transform: scale(1.03);
+            border-color: var(--primary);
+            box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2);
+        }
+
+        .icon {
+            width: 50px;
+            height: 50px;
+            background: #eff6ff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        .content span {
+            display: block;
+            font-size: 1rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .tag {
+            font-size: 0.7rem;
+            background: #dcfce7;
+            color: #166534;
+            padding: 2px 8px;
+            border-radius: 5px;
+            margin-top: 5px;
+            display: inline-block;
+        }
+    </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Kho Đề Ôn Thi</h1>
-      <ul>
-        <li><a href="Đề thi minh họa 1 Giữa kì 1 Toán 12 – THPT Việt Đức.html">Đề thi minh họa 1 Giữa kì 1 Toán 12 – THPT Việt Đức</a></li>
-        <li><a href="Đề thi minh họa 2 Giữa kì 1 Toán 12 – THPT Việt Đức.html">Đề thi minh họa 2 Giữa kì 1 Toán 12 – THPT Việt Đức</a></li>
-        <li><a href="Đề thi Giữa kì 1 Toán 12 – THPT TPhú.html">Đề thi Giữa kì 1 Toán 12 – THPT TPhú</a></li>
-        <li><a href="Đề thi HK1.1 Toán 12 – THPT Vạn Phúc.html">Đề thi HK1.1 Toán 12 – THPT Vạn Phúc</a></li>
-        <li><a href="Đề thi HK1.2 Toán 12 – THPT Vạn Phúc.html">Đề thi HK1.2 Toán 12 – THPT Vạn Phúc</a></li>
-        <li><a href="Đề thi HK1 Toán 12 – THPT Phạm Hồng Thái.html">Đề thi HK1 Toán 12 – THPT Phạm Hồng Thái</a></li>
-        <li><a href="Đề thi HK1 Toán 12 – THPT chuyên ĐH Vinh.html">Đề thi HK1 Toán 12 – THPT chuyên ĐH Vinh</a></li>
-        <li><a href="Đề thi HK1 Toán 12 – THPT Lương Thế Vinh.html">Đề thi HK1 Toán 12 – THPT Lương Thế Vinh</a></li>
-        <li><a href="Đề thi HK1 Toán 12 – THPT Nhữ Văn Lan.html">Đề thi HK1 Toán 12 – THPT Nhữ Văn Lan</a></li>
-        <li><a href="Đề thi HK1 Toán 12 – THPT Bảo Thắng 3.html">Đề thi HK1 Toán 12 – THPT Bảo Thắng 3</a></li>
-      </ul>
+
+<div class="container">
+    <h1>📚 Kho Đề Ôn Thi</h1>
+    
+    <div class="grid-exams">
+        <a href="Đề thi minh họa 1 Giữa kì 1 Toán 12 – THPT Việt Đức.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <div class="content">
+                <span>Minh họa 1 - THPT Việt Đức</span>
+                <div class="tag">Giữa kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi minh họa 2 Giữa kì 1 Toán 12 – THPT Việt Đức.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <div class="content">
+                <span>Minh họa 2 - THPT Việt Đức</span>
+                <div class="tag">Giữa kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi Giữa kì 1 Toán 12 – THPT TPhú.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-file-contract"></i></div>
+            <div class="content">
+                <span>THPT Tây Phú</span>
+                <div class="tag">Giữa kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi HK1.1 Toán 12 – THPT Vạn Phúc.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-file-pen"></i></div>
+            <div class="content">
+                <span>THPT Vạn Phúc (Bản 1.1)</span>
+                <div class="tag">Học kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi HK1.2 Toán 12 – THPT Vạn Phúc.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-file-pen"></i></div>
+            <div class="content">
+                <span>THPT Vạn Phúc (Bản 1.2)</span>
+                <div class="tag">Học kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi HK1 Toán 12 – THPT Phạm Hồng Thái.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-school"></i></div>
+            <div class="content">
+                <span>THPT Phạm Hồng Thái</span>
+                <div class="tag">Học kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi HK1 Toán 12 – THPT chuyên ĐH Vinh.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-star"></i></div>
+            <div class="content">
+                <span>THPT chuyên ĐH Vinh</span>
+                <div class="tag">Học kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi HK1 Toán 12 – THPT Lương Thế Vinh.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="content">
+                <span>THPT Lương Thế Vinh</span>
+                <div class="tag">Học kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi HK1 Toán 12 – THPT Nhữ Văn Lan.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-file-circle-check"></i></div>
+            <div class="content">
+                <span>THPT Nhữ Văn Lan</span>
+                <div class="tag">Học kì 1 - Toán 12</div>
+            </div>
+        </a>
+
+        <a href="Đề thi HK1 Toán 12 – THPT Bảo Thắng 3.html" class="exam-card">
+            <div class="icon"><i class="fa-solid fa-book"></i></div>
+            <div class="content">
+                <span>THPT Bảo Thắng 3</span>
+                <div class="tag">Học kì 1 - Toán 12</div>
+            </div>
+        </a>
     </div>
+</div>
+
 </body>
 </html>
