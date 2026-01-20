@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đề thi HK1 Toán 12 – THPT Phạm Hồng Thái</title>
+  <style>
+    img { width: 80%; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+  <h1>Đề thi HK1 Toán 12 – THPT Phạm Hồng Thái</h1>
+
+  <div id="de-thi-container"></div>
+
+  <script>
+    const pages = [
+      "PHT1.jpg",
+      "PHT2.jpg",
+      "PHT3.jpg",
+      "PHT4.jpg",
+      "PHT5.jpg",
+    ];
+
+    const container = document.getElementById("de-thi-container");
+
+    pages.forEach(src => {
+      const img = document.createElement("img");
+      img.src = src;
+      container.appendChild(img);
+    });
+  </script>
+</body>
+</html>

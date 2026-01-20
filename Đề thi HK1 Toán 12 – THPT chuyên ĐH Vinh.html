@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đề thi HK1 Toán 12 – THPT chuyên ĐH Vinh</title>
+  <style>
+    img { width: 80%; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+  <h1>Đề thi HK1 Toán 12 – THPT chuyên ĐH Vinh</h1>
+
+  <div id="de-thi-container"></div>
+
+  <script>
+    const pages = [
+      "V1.jpg",
+      "V2.jpg",
+      "V3.jpg",
+      "V4.jpg",
+    ];
+
+    const container = document.getElementById("de-thi-container");
+
+    pages.forEach(src => {
+      const img = document.createElement("img");
+      img.src = src;
+      container.appendChild(img);
+    });
+  </script>
+</body>
+</html>

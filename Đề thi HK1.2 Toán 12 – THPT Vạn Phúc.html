@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đề thi HK1.2 Toán 12 – THPT Vạn Phúc</title>
+  <style>
+    img { width: 80%; margin: 20px auto; display: block; }
+  </style>
+</head>
+<body>
+  <h1>Đề thi HK1.2 Toán 12 – THPT Vạn Phúc</h1>
+
+  <div id="de-thi-container"></div>
+
+  <script>
+    const pages = [
+      "30.jpg",
+      "31.jpg",
+      "32.jpg",
+      "33.jpg",
+    ];
+
+    const container = document.getElementById("de-thi-container");
+
+    pages.forEach(src => {
+      const img = document.createElement("img");
+      img.src = src;
+      container.appendChild(img);
+    });
+  </script>
+</body>
+</html>
